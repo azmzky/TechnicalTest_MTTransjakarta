@@ -10,7 +10,9 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "cypress": "^15.18.0"
+    "@4tw/cypress-drag-drop": "^2.3.1",
+    "cypress": "^15.18.0",
+    "cypress-real-events": "^1.15.0"
   },
   "dependencies": {
     "neat-csv": "^7.0.0"
