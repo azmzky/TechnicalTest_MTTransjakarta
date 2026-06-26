@@ -38,5 +38,20 @@ describe('Negative Registration', () => {
       .should('exist')
 
   })
+  it('Should not submit empty age', () => {
+
+  cy.get('#firstName').type('Andi')
+  cy.get('#lastName').type('Wijaya')
+  cy.get('#userEmail').type('andi@test.com')
+
+  cy.get('#salary').type('5000')
+  cy.get('#department').type('IT')
+
+  cy.get('#submit').click()
+
+  cy.get('#age:invalid')
+    .should('exist')
+
+})
 
 })

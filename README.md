@@ -16,7 +16,6 @@ Automation testing project using Cypress with:
 * Node.js
 * Git
 * GitHub
-
 ## Test Scenarios
 
 ### Positive Test
@@ -45,4 +44,4 @@ npx cypress open
 
 ## Author
 
-Adella Salsabila
+Muhammad Azmi Zaky
